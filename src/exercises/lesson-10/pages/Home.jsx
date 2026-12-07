@@ -1,4 +1,6 @@
-import { Link } from 'react-router';
+import { Link } from 'react-router-dom';
+
+const BASE = '/lessons/lesson-10';
 
 export default function Home({ products }) {
   return (
@@ -41,6 +43,8 @@ export default function Home({ products }) {
             <p style={{ margin: 0 }}>
               <strong>${p.price.toFixed(2)}</strong>
             </p>
+
+            <Link to={`${BASE}/products/${p.id}`}>View details</Link>
           </article>
         ))}
       </div>
